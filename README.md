@@ -1,4 +1,7 @@
 # brunodb
+
+[![PyPI](https://img.shields.io/pypi/v/brunodb)](https://pypi.org/project/brunodb/)
+
 Brunodb is a lightweight but useful python interface for sqlite and 
 postgres. It is tailored to data science workflows which are basically 
 high throughout streaming computation patterns (rather than 
